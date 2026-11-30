@@ -1,0 +1,29 @@
+name: Build static site
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate English and Russian pages
+        run: python3 build.py --output "$RUNNER_TEMP/site"
+      - name: Verify checked-in Pages output
+        run: python3 build.py --check
+      - uses: actions/upload-artifact@v4
+        with:
+          name: static-site
+          path: ${{ runner.temp }}/site
+          include-hidden-files: true

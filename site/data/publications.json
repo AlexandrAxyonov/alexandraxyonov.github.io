@@ -1,0 +1,1211 @@
+[
+  {
+    "year": 2026,
+    "title": "EdFitter: a hybrid course recommendation system using large language models",
+    "authors": [
+      "Sergei Koltcov",
+      "Dmitry Ryumin",
+      "Alexandr Axyonov",
+      "Olessia Koltsova",
+      "Sergey Nikolenko",
+      "Anton Surkov",
+      "Konstantin Semenov"
+    ],
+    "owner": 2,
+    "venue": "PeerJ Computer Science",
+    "url": "https://doi.org/10.7717/peerj-cs.4141",
+    "links": {
+      "paper": "https://doi.org/10.7717/peerj-cs.4141"
+    },
+    "citation": {
+      "type": "article",
+      "key": "koltcov2026edfitterahybrid",
+      "journal": "PeerJ Computer Science",
+      "year": "2026",
+      "url": "https://doi.org/10.7717/peerj-cs.4141",
+      "doi": "10.7717/peerj-cs.4141"
+    }
+  },
+  {
+    "year": 2026,
+    "title": "TACME: Task-Aware Cross-Modal Experts for Disjoint-Corpus Multimodal Behavioral Understanding",
+    "authors": [
+      "Elena Ryumina",
+      "Alexandr Axyonov",
+      "Dmitry Ryumin"
+    ],
+    "owner": 1,
+    "venue": "Findings of EMNLP",
+    "url": "https://aclanthology.org/2026.findings-emnlp.957/",
+    "links": {
+      "paper": "https://aclanthology.org/2026.findings-emnlp.957/",
+      "code": "https://github.com/LEYA-HSE/TACME"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ryumina2026tacmetaskaware",
+      "booktitle": "Findings of EMNLP",
+      "year": "2026",
+      "url": "https://aclanthology.org/2026.findings-emnlp.957/",
+      "doi": "10.18653/2026.findings-emnlp.957"
+    }
+  },
+  {
+    "year": 2026,
+    "title": "A Unified Perspective on Multimodal Emotion Recognition, Personality Trait Assessment, and Ambivalence/Hesitancy Recognition: Corpora, Methods, Evaluation, and Open Challenges",
+    "authors": [
+      "Angelina Egorova",
+      "Timur Abdulkadirov",
+      "Ekaterina Ryabova",
+      "Yulia Morozova",
+      "Alexandr Axyonov",
+      "Dmitry Ryumin"
+    ],
+    "owner": 4,
+    "venue": "Big Data and Cognitive Computing",
+    "url": "https://doi.org/10.3390/bdcc10100358",
+    "links": {
+      "paper": "https://doi.org/10.3390/bdcc10100358"
+    },
+    "citation": {
+      "type": "article",
+      "key": "egorova2026aunifiedperspective",
+      "journal": "Big Data and Cognitive Computing",
+      "year": "2026",
+      "url": "https://doi.org/10.3390/bdcc10100358",
+      "doi": "10.3390/bdcc10100358"
+    }
+  },
+  {
+    "year": 2026,
+    "title": "MM-PSYCHE: Multimodal Multitask Psychological Characteristic Estimation Through Cross-Domain Semi-Supervised Learning",
+    "authors": [
+      "Elena Ryumina",
+      "Alexandr Axyonov",
+      "Darya Koryakovskaya",
+      "Timur Abdulkadirov",
+      "Angelina Egorova",
+      "Sergey Fedchin",
+      "Alexander Zaburdaev",
+      "Iana Salova",
+      "Andrey Savchenko",
+      "Dmitry Ryumin"
+    ],
+    "owner": 1,
+    "venue": "IEEE Access",
+    "url": "https://doi.org/10.1109/ACCESS.2026.3723020",
+    "links": {
+      "paper": "https://doi.org/10.1109/ACCESS.2026.3723020",
+      "code": "https://github.com/LEYA-HSE/MM-PSYCHE"
+    },
+    "citation": {
+      "type": "article",
+      "key": "ryumina2026mmpsychemultimodal",
+      "journal": "IEEE Access",
+      "year": "2026",
+      "url": "https://doi.org/10.1109/ACCESS.2026.3723020",
+      "doi": "10.1109/ACCESS.2026.3723020"
+    }
+  },
+  {
+    "year": 2026,
+    "title": "Team RAS in 11th ABAW Competition: Multimodal Ambivalence Recognition Approach",
+    "authors": [
+      "Elena Ryumina",
+      "Maxim Markitantov",
+      "Alexandr Axyonov",
+      "Fedor Shchetinin",
+      "Timur Abdulkadirov",
+      "Dmitry Ryumin",
+      "Alexey Karpov"
+    ],
+    "owner": 2,
+    "venue": "arXiv preprint (TOMAR)",
+    "url": "https://arxiv.org/abs/2607.14702",
+    "links": {
+      "preprint": "https://arxiv.org/abs/2607.14702",
+      "code": "https://github.com/SMIL-SPCRAS/ECCVW-26"
+    },
+    "citation": {
+      "type": "misc",
+      "key": "ryumina2026teamrasin",
+      "howpublished": "arXiv preprint (TOMAR)",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2607.14702",
+      "archivePrefix": "arXiv",
+      "eprint": "2607.14702"
+    }
+  },
+  {
+    "year": 2026,
+    "title": "From Faces to Behavior Analysis: Adaptive Multimodal Fusion for Valence-Arousal Estimation in-the-Wild",
+    "authors": [
+      "Elena Ryumina",
+      "Maxim Markitantov",
+      "Alexandr Axyonov",
+      "Dmitry Ryumin",
+      "Mikhail Dolgushin",
+      "Denis Dresvyanskiy",
+      "Alexey Karpov"
+    ],
+    "owner": 2,
+    "venue": "CVPR Workshops",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/ABAW/html/Ryumina_From_Faces_to_Behavior_Analysis_Adaptive_Multimodal_Fusion_for_Valence-Arousal_CVPRW_2026_paper.html",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026W/ABAW/html/Ryumina_From_Faces_to_Behavior_Analysis_Adaptive_Multimodal_Fusion_for_Valence-Arousal_CVPRW_2026_paper.html",
+      "code": "https://github.com/SMIL-SPCRAS/CVPRW-26"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ryumina2026fromfacesto",
+      "booktitle": "CVPR Workshops",
+      "year": "2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/ABAW/html/Ryumina_From_Faces_to_Behavior_Analysis_Adaptive_Multimodal_Fusion_for_Valence-Arousal_CVPRW_2026_paper.html"
+    }
+  },
+  {
+    "year": 2026,
+    "title": "Ensemble-based Prototype-Augmented Multimodal Fusion for Ambivalence/Hesitancy Recognition",
+    "authors": [
+      "Elena Ryumina",
+      "Alexandr Axyonov",
+      "Dmitry Sysoev",
+      "Timur Abdulkadirov",
+      "Kirill Almetov",
+      "Yulia Morozova",
+      "Dmitry Ryumin"
+    ],
+    "owner": 1,
+    "venue": "CVPR Workshops",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/ABAW/html/Ryumina_Ensemble-based_Prototype-Augmented_Multimodal_Fusion_for_AmbivalenceHesitancy_Recognition_CVPRW_2026_paper.html",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026W/ABAW/html/Ryumina_Ensemble-based_Prototype-Augmented_Multimodal_Fusion_for_AmbivalenceHesitancy_Recognition_CVPRW_2026_paper.html"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ryumina2026ensemblebasedprototype",
+      "booktitle": "CVPR Workshops",
+      "year": "2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/ABAW/html/Ryumina_Ensemble-based_Prototype-Augmented_Multimodal_Fusion_for_AmbivalenceHesitancy_Recognition_CVPRW_2026_paper.html"
+    }
+  },
+  {
+    "year": 2026,
+    "title": "MAVAGEN: Multimodal Avatar Generation Framework for Personalized Human–Computer Interaction",
+    "authors": [
+      "Alexandr Axyonov",
+      "Elena Ryumina",
+      "Dmitry Ryumin",
+      "Alexey Karpov"
+    ],
+    "owner": 0,
+    "venue": "Multimodal Technologies and Interaction",
+    "url": "https://doi.org/10.3390/mti10050055",
+    "links": {
+      "paper": "https://doi.org/10.3390/mti10050055",
+      "project": "https://smil-spcras.github.io/MAVAGEN/"
+    },
+    "citation": {
+      "type": "article",
+      "key": "axyonov2026mavagenmultimodalavatar",
+      "journal": "Multimodal Technologies and Interaction",
+      "year": "2026",
+      "url": "https://doi.org/10.3390/mti10050055",
+      "doi": "10.3390/mti10050055"
+    }
+  },
+  {
+    "year": 2026,
+    "title": "Multi-task human’s psychological profile analysis based on text data using semi-supervised learning",
+    "authors": [
+      "Darya O. Koryakovskaya",
+      "Alexandr A. Axyonov",
+      "Elena V. Ryumina",
+      "Dmitry A. Ryumin"
+    ],
+    "owner": 1,
+    "venue": "Scientific and Technical Journal of Information Technologies, Mechanics and Optics",
+    "url": "https://doi.org/10.17586/2226-1494-2026-26-2-337-348",
+    "links": {
+      "paper": "https://doi.org/10.17586/2226-1494-2026-26-2-337-348"
+    },
+    "citation": {
+      "type": "article",
+      "key": "koryakovskaya2026multitaskhuman",
+      "journal": "Scientific and Technical Journal of Information Technologies, Mechanics and Optics",
+      "year": "2026",
+      "url": "https://doi.org/10.17586/2226-1494-2026-26-2-337-348",
+      "doi": "10.17586/2226-1494-2026-26-2-337-348"
+    },
+    "ru": {
+      "title": "Многозадачный анализ психологического портрета человека на основе текстовых данных с применением полуконтролируемого обучения",
+      "authors": [
+        "Д. О. Коряковская",
+        "А. А. Аксёнов",
+        "Е. В. Рюмина",
+        "Д. А. Рюмин"
+      ],
+      "venue": "Научно-технический вестник информационных технологий, механики и оптики",
+      "url": "https://ntv.ifmo.ru/ru/article/24177/mnogozadachnyy_analiz_psihologicheskogo_portreta_cheloveka_na_osnove_tekstovyh_dannyh_s_primeneniem_polukontroliruemogo_obucheniya.htm"
+    }
+  },
+  {
+    "year": 2026,
+    "title": "DEPART: Multi-Task Interpretable Depression and Parkinson’s Disease Detection from In-the-Wild Video Data",
+    "authors": [
+      "Elena Ryumina",
+      "Alexandr Axyonov",
+      "Mikhail Dolgushin",
+      "Dmitry Ryumin",
+      "Alexey Karpov"
+    ],
+    "owner": 1,
+    "venue": "Big Data and Cognitive Computing",
+    "url": "https://doi.org/10.3390/bdcc10030089",
+    "links": {
+      "paper": "https://doi.org/10.3390/bdcc10030089"
+    },
+    "citation": {
+      "type": "article",
+      "key": "ryumina2026departmultitask",
+      "journal": "Big Data and Cognitive Computing",
+      "year": "2026",
+      "url": "https://doi.org/10.3390/bdcc10030089",
+      "doi": "10.3390/bdcc10030089"
+    }
+  },
+  {
+    "year": 2026,
+    "title": "SSL-MEPR: A Semi-Supervised Multi-Task Cross-Domain Learning Framework for Multimodal Emotion and Personality Recognition",
+    "authors": [
+      "Elena Ryumina",
+      "Alexandr Axyonov",
+      "Darya Koryakovskaya",
+      "Timur Abdulkadirov",
+      "Angelina Egorova",
+      "Sergey Fedchin",
+      "Alexander Zaburdaev",
+      "Dmitry Ryumin"
+    ],
+    "owner": 1,
+    "venue": "Machine Learning and Knowledge Extraction",
+    "url": "https://doi.org/10.3390/make8030056",
+    "links": {
+      "paper": "https://doi.org/10.3390/make8030056"
+    },
+    "citation": {
+      "type": "article",
+      "key": "ryumina2026sslmepra",
+      "journal": "Machine Learning and Knowledge Extraction",
+      "year": "2026",
+      "url": "https://doi.org/10.3390/make8030056",
+      "doi": "10.3390/make8030056"
+    }
+  },
+  {
+    "year": 2025,
+    "title": "Multimodal Generation of Speech, Facial Expressions, and Gestures in Digital Avatars: Current Methods and Future Prospects",
+    "authors": [
+      "Alexandr A. Axyonov"
+    ],
+    "owner": 0,
+    "venue": "Proceedings of Voronezh State University. Series: Systems Analysis and Information Technologies",
+    "url": "https://doi.org/10.17308/sait/1995-5499/2025/4/155-182",
+    "links": {
+      "paper": "https://doi.org/10.17308/sait/1995-5499/2025/4/155-182"
+    },
+    "citation": {
+      "type": "article",
+      "key": "axyonov2025multimodalgenerationof",
+      "journal": "Proceedings of Voronezh State University. Series: Systems Analysis and Information Technologies",
+      "year": "2025",
+      "url": "https://doi.org/10.17308/sait/1995-5499/2025/4/155-182",
+      "doi": "10.17308/sait/1995-5499/2025/4/155-182"
+    },
+    "ru": {
+      "title": "Многомодальная генерация речи, мимики и жестов в цифровых аватарах: современные методы и перспективы",
+      "authors": [
+        "А. А. Аксёнов"
+      ],
+      "venue": "Вестник ВГУ. Серия: Системный анализ и информационные технологии",
+      "url": "https://journals.vsu.ru/sait/ru/article/view/13522"
+    }
+  },
+  {
+    "year": 2025,
+    "title": "Cross-Lingual Bimodal Emotion Recognition with LLM-Based Label Smoothing",
+    "authors": [
+      "Elena Ryumina",
+      "Alexandr Axyonov",
+      "Timur Abdulkadirov",
+      "Darya Koryakovskaya",
+      "Dmitry Ryumin"
+    ],
+    "owner": 1,
+    "venue": "Big Data and Cognitive Computing",
+    "url": "https://doi.org/10.3390/bdcc9110285",
+    "links": {
+      "paper": "https://doi.org/10.3390/bdcc9110285"
+    },
+    "citation": {
+      "type": "article",
+      "key": "ryumina2025crosslingualbimodal",
+      "journal": "Big Data and Cognitive Computing",
+      "year": "2025",
+      "url": "https://doi.org/10.3390/bdcc9110285",
+      "doi": "10.3390/bdcc9110285"
+    }
+  },
+  {
+    "year": 2025,
+    "title": "Zero-Shot Multimodal Compound Expression Recognition Approach using Off-the-Shelf Large Visual-Language Models",
+    "authors": [
+      "Elena Ryumina",
+      "Maxim Markitantov",
+      "Alexandr Axyonov",
+      "Dmitry Ryumin",
+      "Mikhail Dolgushin",
+      "Alexey Karpov"
+    ],
+    "owner": 2,
+    "venue": "ICCV Workshops",
+    "url": "https://openaccess.thecvf.com/content/ICCV2025W/ABAW/html/Ryumina_Zero-Shot_Multimodal_Compound_Expression_Recognition_Approach_using_Off-the-Shelf_Large_Visual-Language_ICCVW_2025_paper.html",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/ICCV2025W/ABAW/html/Ryumina_Zero-Shot_Multimodal_Compound_Expression_Recognition_Approach_using_Off-the-Shelf_Large_Visual-Language_ICCVW_2025_paper.html"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ryumina2025zeroshotmultimodal",
+      "booktitle": "ICCV Workshops",
+      "year": "2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/ABAW/html/Ryumina_Zero-Shot_Multimodal_Compound_Expression_Recognition_Approach_using_Off-the-Shelf_Large_Visual-Language_ICCVW_2025_paper.html"
+    }
+  },
+  {
+    "year": 2025,
+    "title": "NeRF-LipSync: A Diffusion Model for Speech-Driven and View-Consistent Lip Synchronization in Digital Avatars",
+    "authors": [
+      "Alexandr Axyonov",
+      "Mikhail Dolgushin",
+      "Dmitry Ryumin"
+    ],
+    "owner": 0,
+    "venue": "ISPRS Archives",
+    "url": "https://doi.org/10.5194/isprs-archives-XLVIII-2-W9-2025-25-2025",
+    "links": {
+      "paper": "https://doi.org/10.5194/isprs-archives-XLVIII-2-W9-2025-25-2025"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "axyonov2025nerflipsynca",
+      "booktitle": "ISPRS Archives",
+      "year": "2025",
+      "url": "https://doi.org/10.5194/isprs-archives-XLVIII-2-W9-2025-25-2025",
+      "doi": "10.5194/isprs-archives-XLVIII-2-W9-2025-25-2025"
+    }
+  },
+  {
+    "year": 2025,
+    "title": "A method for generating digital avatar animation with speech and non-verbal synchronization based on bimodal data",
+    "authors": [
+      "A. A. Axyonov",
+      "E. V. Ryumina",
+      "D. A. Ryumin"
+    ],
+    "owner": 0,
+    "venue": "Scientific and Technical Journal of Information Technologies, Mechanics and Optics",
+    "url": "https://doi.org/10.17586/2226-1494-2025-25-4-651-662",
+    "links": {
+      "paper": "https://doi.org/10.17586/2226-1494-2025-25-4-651-662"
+    },
+    "citation": {
+      "type": "article",
+      "key": "axyonov2025amethodfor",
+      "journal": "Scientific and Technical Journal of Information Technologies, Mechanics and Optics",
+      "year": "2025",
+      "url": "https://doi.org/10.17586/2226-1494-2025-25-4-651-662",
+      "doi": "10.17586/2226-1494-2025-25-4-651-662"
+    },
+    "ru": {
+      "title": "Метод генерации анимации цифрового аватара с речевой и невербальной синхронизацией на основе бимодальных данных",
+      "authors": [
+        "А. А. Аксёнов",
+        "Е. В. Рюмина",
+        "Д. А. Рюмин"
+      ],
+      "venue": "Научно-технический вестник информационных технологий, механики и оптики",
+      "url": "https://ntv.ifmo.ru/ru/article/23668/metod_generacii_animacii_cifrovogo_avatara_s_rechevoy_i_neverbalnoy_sinhronizaciey_na_osnove_bimodalnyh_dannyh.htm"
+    }
+  },
+  {
+    "year": 2025,
+    "title": "Multi-Corpus Emotion Recognition Method based on Cross-Modal Gated Attention Fusion",
+    "authors": [
+      "Elena Ryumina",
+      "Dmitry Ryumin",
+      "Alexandr Axyonov",
+      "Denis Ivanko",
+      "Alexey Karpov"
+    ],
+    "owner": 2,
+    "venue": "Pattern Recognition Letters",
+    "url": "https://doi.org/10.1016/j.patrec.2025.02.024",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.patrec.2025.02.024",
+      "project": "https://smil-spcras.github.io/MER/",
+      "code": "https://github.com/SMIL-SPCRAS/MER"
+    },
+    "citation": {
+      "type": "article",
+      "key": "ryumina2025multicorpusemotion",
+      "journal": "Pattern Recognition Letters",
+      "year": "2025",
+      "url": "https://doi.org/10.1016/j.patrec.2025.02.024",
+      "doi": "10.1016/j.patrec.2025.02.024"
+    }
+  },
+  {
+    "year": 2024,
+    "title": "OpenAV: Bilingual Dataset for Audio-Visual Voice Control of a Computer for Hand Disabled People",
+    "authors": [
+      "D. Ivanko",
+      "D. Ryumin",
+      "A. Axyonov",
+      "A. Kashevnik",
+      "A. Karpov"
+    ],
+    "owner": 2,
+    "venue": "SPECOM",
+    "url": "https://doi.org/10.1007/978-3-031-77961-9_12",
+    "links": {
+      "paper": "https://doi.org/10.1007/978-3-031-77961-9_12"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ivanko2024openavbilingualdataset",
+      "booktitle": "SPECOM",
+      "year": "2024",
+      "url": "https://doi.org/10.1007/978-3-031-77961-9_12",
+      "doi": "10.1007/978-3-031-77961-9_12"
+    }
+  },
+  {
+    "year": 2024,
+    "title": "Audio-Visual Speech Recognition based on Regulated Transformer and Spatio-Temporal Fusion Strategy for Driver Assistive Systems",
+    "authors": [
+      "D. Ryumin",
+      "A. Axyonov",
+      "E. Ryumina",
+      "D. Ivanko",
+      "A. Kashevnik",
+      "A. Karpov"
+    ],
+    "owner": 1,
+    "venue": "Expert Systems with Applications",
+    "url": "https://doi.org/10.1016/j.eswa.2024.124159",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.eswa.2024.124159",
+      "project": "https://smil-spcras.github.io/AVCRFormer/"
+    },
+    "citation": {
+      "type": "article",
+      "key": "ryumin2024audiovisualspeech",
+      "journal": "Expert Systems with Applications",
+      "year": "2024",
+      "url": "https://doi.org/10.1016/j.eswa.2024.124159",
+      "doi": "10.1016/j.eswa.2024.124159"
+    }
+  },
+  {
+    "year": 2024,
+    "title": "Audio-Visual Speech Recognition In-The-Wild: Multi-Angle Vehicle Cabin Corpus and Attention-Based Method",
+    "authors": [
+      "Alexandr Axyonov",
+      "Dmitry Ryumin",
+      "Denis Ivanko",
+      "Alexey M. Kashevnik",
+      "Alexey Karpov"
+    ],
+    "owner": 0,
+    "venue": "ICASSP",
+    "url": "https://doi.org/10.1109/ICASSP48485.2024.10448048",
+    "links": {
+      "paper": "https://doi.org/10.1109/ICASSP48485.2024.10448048",
+      "project": "https://smil-spcras.github.io/DAVIS/"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "axyonov2024audiovisualspeech",
+      "booktitle": "ICASSP",
+      "year": "2024",
+      "url": "https://doi.org/10.1109/ICASSP48485.2024.10448048",
+      "doi": "10.1109/ICASSP48485.2024.10448048"
+    }
+  },
+  {
+    "year": 2023,
+    "title": "EMO-AVSR: Two-Level Approach for Audio-Visual Emotional Speech Recognition",
+    "authors": [
+      "D. Ivanko",
+      "E. Ryumina",
+      "D. Ryumin",
+      "A. Axyonov",
+      "A. Kashevnik",
+      "A. Karpov"
+    ],
+    "owner": 3,
+    "venue": "SPECOM",
+    "url": "https://doi.org/10.1007/978-3-031-48309-7_2",
+    "links": {
+      "paper": "https://doi.org/10.1007/978-3-031-48309-7_2"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ivanko2023emoavsrtwo",
+      "booktitle": "SPECOM",
+      "year": "2023",
+      "url": "https://doi.org/10.1007/978-3-031-48309-7_2",
+      "doi": "10.1007/978-3-031-48309-7_2"
+    }
+  },
+  {
+    "year": 2023,
+    "title": "Cross-Language Transfer Learning using Visual Information for Automatic Sign Gesture Recognition",
+    "authors": [
+      "D. Ryumin",
+      "D. Ivanko",
+      "A. Axyonov"
+    ],
+    "owner": 2,
+    "venue": "ISPRS Archives",
+    "url": "https://doi.org/10.5194/isprs-archives-XLVIII-2-W3-2023-209-2023",
+    "links": {
+      "paper": "https://doi.org/10.5194/isprs-archives-XLVIII-2-W3-2023-209-2023"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ryumin2023crosslanguagetransfer",
+      "booktitle": "ISPRS Archives",
+      "year": "2023",
+      "url": "https://doi.org/10.5194/isprs-archives-XLVIII-2-W3-2023-209-2023",
+      "doi": "10.5194/isprs-archives-XLVIII-2-W3-2023-209-2023"
+    }
+  },
+  {
+    "year": 2023,
+    "title": "Neural network-based method for visual recognition of driver’s voice commands using attention mechanism",
+    "authors": [
+      "A. A. Axyonov",
+      "E. V. Ryumina",
+      "D. A. Ryumin",
+      "D. V. Ivanko",
+      "A. A. Karpov"
+    ],
+    "owner": 0,
+    "venue": "Scientific and Technical Journal of Information Technologies, Mechanics and Optics",
+    "url": "https://doi.org/10.17586/2226-1494-2023-23-4-767-775",
+    "links": {
+      "paper": "https://doi.org/10.17586/2226-1494-2023-23-4-767-775"
+    },
+    "citation": {
+      "type": "article",
+      "key": "axyonov2023neuralnetworkbased",
+      "journal": "Scientific and Technical Journal of Information Technologies, Mechanics and Optics",
+      "year": "2023",
+      "url": "https://doi.org/10.17586/2226-1494-2023-23-4-767-775",
+      "doi": "10.17586/2226-1494-2023-23-4-767-775"
+    },
+    "ru": {
+      "title": "Нейросетевой метод визуального распознавания голосовых команд водителя с использованием механизма внимания",
+      "authors": [
+        "А. А. Аксёнов",
+        "Е. В. Рюмина",
+        "Д. А. Рюмин",
+        "Д. В. Иванько",
+        "А. А. Карпов"
+      ],
+      "venue": "Научно-технический вестник информационных технологий, механики и оптики",
+      "url": "https://ntv.ifmo.ru/ru/article/22203/neyrosetevoy_metod_vizualnogo_raspoznavaniya_golosovyh_komand_voditelya_s_ispolzovaniem_mehanizma_vnimaniya.htm"
+    }
+  },
+  {
+    "year": 2022,
+    "title": "RUSAVIC Corpus: Russian Audio-Visual Speech in Cars",
+    "authors": [
+      "D. Ivanko",
+      "A. Axyonov",
+      "D. Ryumin",
+      "A. Kashevnik",
+      "A. Karpov"
+    ],
+    "owner": 1,
+    "venue": "LREC",
+    "url": "https://aclanthology.org/2022.lrec-1.166/",
+    "links": {
+      "paper": "https://aclanthology.org/2022.lrec-1.166/"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ivanko2022rusaviccorpusrussian",
+      "booktitle": "LREC",
+      "year": "2022",
+      "url": "https://aclanthology.org/2022.lrec-1.166/"
+    }
+  },
+  {
+    "year": 2022,
+    "title": "DAVIS: Driver’s Audio-Visual Speech Recognition",
+    "authors": [
+      "D. Ivanko",
+      "D. Ryumin",
+      "A. Kashevnik",
+      "A. Axyonov",
+      "A. Kitenko",
+      "I. Lashkov",
+      "A. Karpov"
+    ],
+    "owner": 3,
+    "venue": "INTERSPEECH",
+    "url": "https://www.isca-speech.org/archive/interspeech_2022/ivanko22_interspeech.html",
+    "links": {
+      "paper": "https://www.isca-speech.org/archive/interspeech_2022/ivanko22_interspeech.html"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ivanko2022davisdrivers",
+      "booktitle": "INTERSPEECH",
+      "year": "2022",
+      "url": "https://www.isca-speech.org/archive/interspeech_2022/ivanko22_interspeech.html"
+    }
+  },
+  {
+    "year": 2022,
+    "title": "MIDriveSafely: Multimodal Interaction for Drive Safely",
+    "authors": [
+      "D. Ivanko",
+      "A. Kashevnik",
+      "D. Ryumin",
+      "A. Kitenko",
+      "A. Axyonov",
+      "I. Lashkov",
+      "A. Karpov"
+    ],
+    "owner": 4,
+    "venue": "ICMI",
+    "url": "https://doi.org/10.1145/3536221.3557037",
+    "links": {
+      "paper": "https://doi.org/10.1145/3536221.3557037"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ivanko2022midrivesafelymultimodalinteraction",
+      "booktitle": "ICMI",
+      "year": "2022",
+      "url": "https://doi.org/10.1145/3536221.3557037",
+      "doi": "10.1145/3536221.3557037"
+    }
+  },
+  {
+    "year": 2022,
+    "title": "Visual Speech Recognition in a Driver Assistance System",
+    "authors": [
+      "D. Ivanko",
+      "D. Ryumin",
+      "A. Axyonov",
+      "A. Kashevnik",
+      "A. Karpov"
+    ],
+    "owner": 2,
+    "venue": "EUSIPCO",
+    "url": "https://doi.org/10.23919/EUSIPCO55093.2022.9909819",
+    "links": {
+      "paper": "https://doi.org/10.23919/EUSIPCO55093.2022.9909819"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ivanko2022visualspeechrecognition",
+      "booktitle": "EUSIPCO",
+      "year": "2022",
+      "url": "https://doi.org/10.23919/EUSIPCO55093.2022.9909819",
+      "doi": "10.23919/EUSIPCO55093.2022.9909819"
+    }
+  },
+  {
+    "year": 2022,
+    "title": "Method for Visual Analysis of Driver’s Face for Automatic Lip-Reading in the Wild",
+    "authors": [
+      "A. A. Axyonov",
+      "D. A. Ryumin",
+      "A. M. Kashevnik",
+      "D. V. Ivanko",
+      "A. A. Karpov"
+    ],
+    "owner": 0,
+    "venue": "Computer Optics",
+    "url": "https://doi.org/10.18287/2412-6179-CO-1092",
+    "links": {
+      "paper": "https://doi.org/10.18287/2412-6179-CO-1092"
+    },
+    "citation": {
+      "type": "article",
+      "key": "axyonov2022methodforvisual",
+      "journal": "Computer Optics",
+      "year": "2022",
+      "url": "https://doi.org/10.18287/2412-6179-CO-1092",
+      "doi": "10.18287/2412-6179-CO-1092"
+    },
+    "ru": {
+      "title": "Метод визуального анализа лица водителя для автоматического чтения речи по губам при управлении транспортным средством",
+      "authors": [
+        "А. А. Аксёнов",
+        "Д. А. Рюмин",
+        "А. М. Кашевник",
+        "Д. В. Иванько",
+        "А. А. Карпов"
+      ],
+      "venue": "Компьютерная оптика",
+      "url": "https://computeroptics.ru/KO/Annot/KO46-6/460614.html"
+    }
+  },
+  {
+    "year": 2022,
+    "title": "A method of multimodal machine sign language translation for natural human-computer interaction",
+    "authors": [
+      "A. A. Axyonov",
+      "I. A. Kagirov",
+      "D. A. Ryumin"
+    ],
+    "owner": 0,
+    "venue": "Scientific and Technical Journal of Information Technologies, Mechanics and Optics",
+    "url": "https://doi.org/10.17586/2226-1494-2022-22-3-585-593",
+    "links": {
+      "paper": "https://doi.org/10.17586/2226-1494-2022-22-3-585-593"
+    },
+    "citation": {
+      "type": "article",
+      "key": "axyonov2022amethodof",
+      "journal": "Scientific and Technical Journal of Information Technologies, Mechanics and Optics",
+      "year": "2022",
+      "url": "https://doi.org/10.17586/2226-1494-2022-22-3-585-593",
+      "doi": "10.17586/2226-1494-2022-22-3-585-593"
+    },
+    "ru": {
+      "title": "Метод многомодального машинного сурдоперевода для естественного человеко-машинного взаимодействия",
+      "authors": [
+        "А. А. Аксёнов",
+        "И. А. Кагиров",
+        "Д. А. Рюмин"
+      ],
+      "venue": "Научно-технический вестник информационных технологий, механики и оптики",
+      "url": "https://ntv.ifmo.ru/ru/article/21277/metod_mnogomodalnogo_mashinnogo_surdoperevoda_dlya_estestvennogo_cheloveko-mashinnogo_vzaimodeystviya.htm"
+    }
+  },
+  {
+    "year": 2021,
+    "title": "Multimodal Corpus Design for Audio-Visual Speech Recognition in Vehicle Cabin",
+    "authors": [
+      "A. Kashevnik",
+      "I. Lashkov",
+      "A. Axyonov",
+      "D. Ivanko",
+      "D. Ryumin",
+      "A. Kolchin",
+      "A. Karpov"
+    ],
+    "owner": 2,
+    "venue": "IEEE Access",
+    "url": "https://doi.org/10.1109/ACCESS.2021.3062752",
+    "links": {
+      "paper": "https://doi.org/10.1109/ACCESS.2021.3062752"
+    },
+    "citation": {
+      "type": "article",
+      "key": "kashevnik2021multimodalcorpusdesign",
+      "journal": "IEEE Access",
+      "year": "2021",
+      "url": "https://doi.org/10.1109/ACCESS.2021.3062752",
+      "doi": "10.1109/ACCESS.2021.3062752"
+    }
+  },
+  {
+    "year": 2021,
+    "title": "Speaker-Dependent Visual Command Recognition in Vehicle Cabin: Methodology and Evaluation",
+    "authors": [
+      "D. Ivanko",
+      "D. Ryumin",
+      "A. Axyonov",
+      "A. Kashevnik"
+    ],
+    "owner": 2,
+    "venue": "SPECOM",
+    "url": "https://doi.org/10.1007/978-3-030-87802-3_27",
+    "links": {
+      "paper": "https://doi.org/10.1007/978-3-030-87802-3_27"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ivanko2021speakerdependentvisual",
+      "booktitle": "SPECOM",
+      "year": "2021",
+      "url": "https://doi.org/10.1007/978-3-030-87802-3_27",
+      "doi": "10.1007/978-3-030-87802-3_27"
+    }
+  },
+  {
+    "year": 2021,
+    "title": "Method of Multi-Modal Video Analysis of Hand Movements for Automatic Recognition of Isolated Signs of Russian Sign Language",
+    "authors": [
+      "A. Axyonov",
+      "D. Ryumin",
+      "I. Kagirov"
+    ],
+    "owner": 0,
+    "venue": "ISPRS Archives",
+    "url": "https://doi.org/10.5194/isprs-archives-XLIV-2-W1-2021-7-2021",
+    "links": {
+      "paper": "https://doi.org/10.5194/isprs-archives-XLIV-2-W1-2021-7-2021"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "axyonov2021methodofmulti",
+      "booktitle": "ISPRS Archives",
+      "year": "2021",
+      "url": "https://doi.org/10.5194/isprs-archives-XLIV-2-W1-2021-7-2021",
+      "doi": "10.5194/isprs-archives-XLIV-2-W1-2021-7-2021"
+    }
+  },
+  {
+    "year": 2021,
+    "title": "Analytical Review of Models and Methods for Automatic Recognition of Gestures and Sign Languages",
+    "authors": [
+      "D. Ryumin",
+      "I. Kagirov",
+      "A. Axyonov",
+      "A. Karpov"
+    ],
+    "owner": 2,
+    "venue": "Information and Control Systems",
+    "url": "https://doi.org/10.31799/1684-8853-2021-6-10-20",
+    "links": {
+      "paper": "https://doi.org/10.31799/1684-8853-2021-6-10-20"
+    },
+    "citation": {
+      "type": "article",
+      "key": "ryumin2021analyticalreviewof",
+      "journal": "Information and Control Systems",
+      "year": "2021",
+      "url": "https://doi.org/10.31799/1684-8853-2021-6-10-20",
+      "doi": "10.31799/1684-8853-2021-6-10-20"
+    },
+    "ru": {
+      "title": "Аналитический обзор моделей и методов автоматического распознавания жестов и жестовых языков",
+      "authors": [
+        "Д. А. Рюмин",
+        "И. А. Кагиров",
+        "А. А. Аксёнов",
+        "А. А. Карпов"
+      ],
+      "venue": "Информационно-управляющие системы",
+      "url": "https://i-us.ru/index.php/ius/article/view/15124"
+    }
+  },
+  {
+    "year": 2020,
+    "title": "TheRuSLan: Database of Russian Sign Language",
+    "authors": [
+      "I. Kagirov",
+      "D. Ivanko",
+      "D. Ryumin",
+      "A. Axyonov",
+      "A. Karpov"
+    ],
+    "owner": 3,
+    "venue": "LREC",
+    "url": "https://aclanthology.org/2020.lrec-1.746/",
+    "links": {
+      "paper": "https://aclanthology.org/2020.lrec-1.746/"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "kagirov2020theruslandatabaseof",
+      "booktitle": "LREC",
+      "year": "2020",
+      "url": "https://aclanthology.org/2020.lrec-1.746/"
+    }
+  },
+  {
+    "year": 2020,
+    "title": "Multimedia Database of Russian Sign Language Items in 3D",
+    "authors": [
+      "I. Kagirov",
+      "D. Ryumin",
+      "A. Axyonov",
+      "A. Karpov"
+    ],
+    "owner": 2,
+    "venue": "Voprosy Jazykoznanija",
+    "url": "https://doi.org/10.31857/S0373658X0008302-1",
+    "links": {
+      "paper": "https://doi.org/10.31857/S0373658X0008302-1"
+    },
+    "citation": {
+      "type": "article",
+      "key": "kagirov2020multimediadatabaseof",
+      "journal": "Voprosy Jazykoznanija",
+      "year": "2020",
+      "url": "https://doi.org/10.31857/S0373658X0008302-1",
+      "doi": "10.31857/S0373658X0008302-1"
+    },
+    "ru": {
+      "title": "Мультимедийная база данных жестов русского жестового языка в трехмерном формате",
+      "authors": [
+        "И. А. Кагиров",
+        "Д. А. Рюмин",
+        "А. А. Аксёнов",
+        "А. А. Карпов"
+      ],
+      "venue": "Вопросы языкознания",
+      "url": "https://vja.ruslang.ru/ru/node/2229"
+    }
+  },
+  {
+    "year": 2020,
+    "title": "A Multimodal User Interface for an Assistive Robotic Shopping Cart",
+    "authors": [
+      "D. Ryumin",
+      "I. Kagirov",
+      "A. Axyonov",
+      "N. Pavlyuk",
+      "A. Saveliev",
+      "I. Kipyatkova",
+      "M. Železný",
+      "I. Mporas",
+      "A. Karpov"
+    ],
+    "owner": 2,
+    "venue": "Electronics",
+    "url": "https://doi.org/10.3390/electronics9122093",
+    "links": {
+      "paper": "https://doi.org/10.3390/electronics9122093"
+    },
+    "citation": {
+      "type": "article",
+      "key": "ryumin2020amultimodaluser",
+      "journal": "Electronics",
+      "year": "2020",
+      "url": "https://doi.org/10.3390/electronics9122093",
+      "doi": "10.3390/electronics9122093"
+    }
+  },
+  {
+    "year": 2020,
+    "title": "Vision-based Assistive Systems for Deaf and Hearing Impaired People",
+    "authors": [
+      "D. Ryumin",
+      "D. Ivanko",
+      "I. Kagirov",
+      "A. Axyonov",
+      "A. Karpov"
+    ],
+    "owner": 3,
+    "venue": "Computer Vision in Advanced Control Systems–5",
+    "url": "https://doi.org/10.1007/978-3-030-33795-7_7",
+    "links": {
+      "paper": "https://doi.org/10.1007/978-3-030-33795-7_7"
+    },
+    "citation": {
+      "type": "incollection",
+      "key": "ryumin2020visionbasedassistive",
+      "booktitle": "Computer Vision in Advanced Control Systems–5",
+      "year": "2020",
+      "url": "https://doi.org/10.1007/978-3-030-33795-7_7",
+      "doi": "10.1007/978-3-030-33795-7_7"
+    }
+  },
+  {
+    "year": 2020,
+    "title": "A Methodology of Multimodal Corpus Creation for Audio-Visual Speech Recognition in Assistive Transport Systems",
+    "authors": [
+      "A. A. Axyonov",
+      "D. V. Ivanko",
+      "I. B. Lashkov",
+      "D. A. Ryumin",
+      "A. M. Kashevnik",
+      "A. A. Karpov"
+    ],
+    "owner": 0,
+    "venue": "Informatization and Communication",
+    "url": "https://doi.org/10.34219/2078-8320-2020-11-5-87-93",
+    "links": {
+      "paper": "https://doi.org/10.34219/2078-8320-2020-11-5-87-93"
+    },
+    "citation": {
+      "type": "article",
+      "key": "axyonov2020amethodologyof",
+      "journal": "Informatization and Communication",
+      "year": "2020",
+      "url": "https://doi.org/10.34219/2078-8320-2020-11-5-87-93",
+      "doi": "10.34219/2078-8320-2020-11-5-87-93"
+    },
+    "ru": {
+      "title": "Методика создания многомодального корпуса для аудиовизуального распознавания речи в ассистивных транспортных системах",
+      "authors": [
+        "А. А. Аксёнов",
+        "Д. В. Иванько",
+        "И. Б. Лашков",
+        "Д. А. Рюмин",
+        "А. М. Кашевник",
+        "А. А. Карпов"
+      ],
+      "venue": "Информатизация и связь",
+      "url": "https://doi.org/10.34219/2078-8320-2020-11-5-87-93"
+    }
+  },
+  {
+    "year": 2019,
+    "title": "Russian Sign Language: History, Grammar and Sociolinguistic Situation in Brief",
+    "authors": [
+      "Ildar Kagirov",
+      "Dmitry Ryumin",
+      "Denis Ivanko",
+      "Alexander Axyonov",
+      "Alexey Karpov"
+    ],
+    "owner": 3,
+    "venue": "Language Technologies for All (LT4All)",
+    "url": "https://lt4all.elra.info/proceedings/lt4all2019/pdf/2019.lt4all-1.18.pdf",
+    "links": {
+      "paper": "https://lt4all.elra.info/proceedings/lt4all2019/pdf/2019.lt4all-1.18.pdf"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "kagirov2019russiansignlanguage",
+      "booktitle": "Language Technologies for All (LT4All)",
+      "year": "2019",
+      "url": "https://lt4all.elra.info/proceedings/lt4all2019/pdf/2019.lt4all-1.18.pdf"
+    }
+  },
+  {
+    "year": 2019,
+    "title": "Human-Robot Interaction with Smart Shopping Trolley using Sign Language: Data Collection",
+    "authors": [
+      "D. Ryumin",
+      "D. Ivanko",
+      "A. Axyonov",
+      "I. Kagirov",
+      "A. Karpov",
+      "M. Železný"
+    ],
+    "owner": 2,
+    "venue": "IEEE PerCom Workshops",
+    "url": "https://doi.org/10.1109/PERCOMW.2019.8730886",
+    "links": {
+      "paper": "https://doi.org/10.1109/PERCOMW.2019.8730886"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ryumin2019humanrobotinteraction",
+      "booktitle": "IEEE PerCom Workshops",
+      "year": "2019",
+      "url": "https://doi.org/10.1109/PERCOMW.2019.8730886",
+      "doi": "10.1109/PERCOMW.2019.8730886"
+    }
+  },
+  {
+    "year": 2019,
+    "title": "Automatic Detection and Recognition of 3D Manual Gestures for Human-Machine Interaction",
+    "authors": [
+      "D. Ryumin",
+      "I. Kagirov",
+      "D. Ivanko",
+      "A. Axyonov",
+      "A. Karpov"
+    ],
+    "owner": 3,
+    "venue": "ISPRS Archives",
+    "url": "https://doi.org/10.5194/isprs-archives-XLII-2-W12-179-2019",
+    "links": {
+      "paper": "https://doi.org/10.5194/isprs-archives-XLII-2-W12-179-2019"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ryumin2019automaticdetectionand",
+      "booktitle": "ISPRS Archives",
+      "year": "2019",
+      "url": "https://doi.org/10.5194/isprs-archives-XLII-2-W12-179-2019",
+      "doi": "10.5194/isprs-archives-XLII-2-W12-179-2019"
+    }
+  },
+  {
+    "year": 2019,
+    "title": "Method for Multimodal Recognition of One-Handed Sign Language Gestures through 3D Convolution and LSTM Neural Networks",
+    "authors": [
+      "I. Kagirov",
+      "D. Ryumin",
+      "A. Axyonov"
+    ],
+    "owner": 2,
+    "venue": "SPECOM",
+    "url": "https://doi.org/10.1007/978-3-030-26061-3_20",
+    "links": {
+      "paper": "https://doi.org/10.1007/978-3-030-26061-3_20"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "kagirov2019methodformultimodal",
+      "booktitle": "SPECOM",
+      "year": "2019",
+      "url": "https://doi.org/10.1007/978-3-030-26061-3_20",
+      "doi": "10.1007/978-3-030-26061-3_20"
+    }
+  },
+  {
+    "year": 2019,
+    "title": "Lip-Reading using Pixel-based and Geometry-based Features for Multimodal Human-Robot Interfaces",
+    "authors": [
+      "D. Ivanko",
+      "D. Ryumin",
+      "I. Kipyatkova",
+      "A. Axyonov",
+      "A. Karpov"
+    ],
+    "owner": 3,
+    "venue": "International Conference on Electromechanics and Robotics",
+    "url": "https://doi.org/10.1007/978-981-13-9267-2_39",
+    "links": {
+      "paper": "https://doi.org/10.1007/978-981-13-9267-2_39"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ivanko2019lipreadingusing",
+      "booktitle": "International Conference on Electromechanics and Robotics",
+      "year": "2019",
+      "url": "https://doi.org/10.1007/978-981-13-9267-2_39",
+      "doi": "10.1007/978-981-13-9267-2_39"
+    }
+  },
+  {
+    "year": 2018,
+    "title": "Designing Advanced Geometric Features for Automatic Russian Visual Speech Recognition",
+    "authors": [
+      "Denis Ivanko",
+      "Dmitry Ryumin",
+      "Alexandr Axyonov",
+      "Miloš Železný"
+    ],
+    "owner": 2,
+    "venue": "SPECOM",
+    "url": "https://doi.org/10.1007/978-3-319-99579-3_26",
+    "links": {
+      "paper": "https://doi.org/10.1007/978-3-319-99579-3_26"
+    },
+    "citation": {
+      "type": "inproceedings",
+      "key": "ivanko2018designingadvancedgeometric",
+      "booktitle": "SPECOM",
+      "year": "2018",
+      "url": "https://doi.org/10.1007/978-3-319-99579-3_26",
+      "doi": "10.1007/978-3-319-99579-3_26"
+    }
+  }
+]

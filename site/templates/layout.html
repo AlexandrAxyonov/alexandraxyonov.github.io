@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="$language">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ef">
+  <meta name="description" content="$description">
+  <title>$title</title>
+  <link rel="canonical" href="$canonical">
+  <link rel="alternate" hreflang="en" href="$english_url">
+  <link rel="alternate" hreflang="ru" href="$russian_url">
+  <link rel="alternate" hreflang="x-default" href="$english_url">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="$person">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:locale" content="$locale">
+  <meta property="og:locale:alternate" content="$alternate_locale">
+  <meta property="og:image" content="$og_image_url">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="$og_image_alt">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/assets/site.css?v=$css_version">
+$scripts
+</head>
+<body>
+  <a class="skip-link" href="#main">$skip</a>
+  <header class="site-header">
+    <div class="masthead shell">
+      <a class="wordmark" href="$home_path"$home_current>$person</a>
+      <nav class="site-nav" aria-label="$main_nav">
+        <a href="$publications_path"$publications_current>$publications</a>
+        <a href="$cv_path"$cv_current>$cv</a>
+        <a class="nav-contact" href="$telegram" target="_blank" rel="noopener">$contact</a>
+      </nav>
+      <nav class="language-switch" aria-label="$language_nav">
+        <a href="$english_path" lang="en" hreflang="en" aria-label="English"$en_current>EN</a>
+        <span aria-hidden="true">/</span>
+        <a href="$russian_path" lang="ru" hreflang="ru" aria-label="Русский"$ru_current>RU</a>
+      </nav>
+    </div>
+  </header>
+
+$main
+  <footer class="site-footer shell">
+    <a class="wordmark" href="$home_path">$person</a>
+    <div class="footer-research">
+      <p>$profiles</p>
+      <nav aria-label="$profiles">
+$footer_profiles
+      </nav>
+    </div>
+    <nav class="footer-contact" aria-label="$footer_contact">
+      <a href="$github" target="_blank" rel="noopener">GitHub</a>
+      <a href="$telegram" target="_blank" rel="noopener">Telegram</a>
+    </nav>
+  </footer>
+</body>
+</html>

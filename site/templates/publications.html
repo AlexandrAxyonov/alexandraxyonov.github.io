@@ -1,0 +1,26 @@
+  <main class="shell subpage" id="main">
+    <header class="subpage-header"><h1>$publications<span class="accent">.</span></h1></header>
+    <div class="publication-search" hidden>
+      <label for="publication-query">$search</label>
+      <input id="publication-query" type="search" autocomplete="off" placeholder="$search_placeholder">
+      <p id="publication-count" role="status"></p>
+    </div>
+    <nav class="year-nav" aria-label="$jump_to_year">
+$year_links
+    </nav>
+
+$publication_sections
+
+    <dialog class="citation-dialog" id="citation-dialog" aria-labelledby="citation-heading">
+      <div class="citation-heading">
+        <h2 id="citation-heading">BibTeX</h2>
+        <form method="dialog"><button type="submit" class="button button-outline">$close</button></form>
+      </div>
+      <pre id="citation-text" tabindex="0" aria-label="$citation_label"></pre>
+      <div class="citation-actions">
+        <button type="button" id="copy-citation" class="button button-dark">$copy</button>
+        <p id="citation-status" role="status"></p>
+      </div>
+    </dialog>
+  </main>
+  <script type="application/json" id="publication-messages">$publication_messages</script>

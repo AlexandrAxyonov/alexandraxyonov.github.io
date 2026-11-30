@@ -2,6 +2,8 @@ const query = document.querySelector("#publication-query");
 const count = document.querySelector("#publication-count");
 const yearNavigation = document.querySelector(".year-nav");
 const yearLinks = new Map([...yearNavigation.querySelectorAll("a")].map(link => [link.hash.slice(1), link]));
+const messages = JSON.parse(document.querySelector("#publication-messages").textContent);
+const plural = new Intl.PluralRules(document.documentElement.lang);
 
 function searchWords(text) {
   return text.toLowerCase().normalize("NFKD").replace(/\p{M}+/gu, "").match(/[\p{L}\p{N}]+/gu) ?? [];
@@ -12,8 +14,10 @@ const groups = [...document.querySelectorAll(".publication-year")].map(section =
   link: yearLinks.get(section.id),
   papers: [...section.querySelectorAll(".publication")].map(paper => ({
     paper,
-    text: searchWords([...paper.querySelectorAll("h3, .publication-authors, .publication-venue")]
-      .map(field => field.textContent).join(" ")).join(" "),
+    text: searchWords([
+      ...[...paper.querySelectorAll("h3, .publication-authors, .publication-venue")].map(field => field.textContent),
+      paper.dataset.searchAlias ?? "",
+    ].join(" ")).join(" "),
   })),
 }));
 
@@ -32,9 +36,8 @@ function filterPublications() {
     link.hidden = !visible;
   }
   yearNavigation.hidden = matches === 0;
-  const label = words.length ? "result" : "publication";
-  const ending = matches === 1 ? "" : "s";
-  count.textContent = matches ? matches + " " + label + ending : "No publications match your search.";
+  const labels = words.length ? messages.results : messages.publications;
+  count.textContent = matches ? `${matches} ${labels[plural.select(matches)]}` : messages.empty;
 }
 
 query.addEventListener("input", filterPublications);
@@ -61,8 +64,8 @@ copyButton.hidden = !navigator.clipboard?.writeText;
 copyButton.addEventListener("click", async () => {
   try {
     await navigator.clipboard.writeText(citationText.textContent);
-    citationStatus.textContent = "Copied.";
+    citationStatus.textContent = messages.copied;
   } catch {
-    citationStatus.textContent = "Select the citation text and copy it.";
+    citationStatus.textContent = messages.copy_failed;
   }
 });

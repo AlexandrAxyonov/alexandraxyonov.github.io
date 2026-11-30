@@ -1,0 +1,10 @@
+{
+  "telegram": "https://t.me/MiSTe_R",
+  "github": "https://github.com/AlexandrAxyonov",
+  "profiles": {
+    "google-scholar": {"name": "Google Scholar", "url": "https://scholar.google.com/citations?user=Hs95wd4AAAAJ"},
+    "orcid": {"name": "ORCID", "url": "https://orcid.org/0000-0002-7479-2851"},
+    "scopus": {"name": "Scopus", "url": "https://www.scopus.com/authid/detail.uri?authorId=57203963345"},
+    "clarivate": {"name": "Web of Science", "url": "https://www.webofscience.com/wos/author/record/AAH-3902-2021"}
+  }
+}
