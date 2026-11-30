@@ -3,8 +3,10 @@ const pageRoot = document.documentElement;
 const viewport = window.visualViewport;
 
 function updateBackToTop() {
-  const viewportHeight = viewport?.height ?? pageRoot.clientHeight;
-  const visible = pageRoot.scrollTop >= viewportHeight;
+  const { clientHeight, scrollHeight, scrollTop } = pageRoot;
+  const viewportHeight = viewport?.height ?? clientHeight;
+  const atBottom = scrollTop + clientHeight >= scrollHeight - 1;
+  const visible = scrollTop > 0 && (scrollTop >= viewportHeight || atBottom);
   backToTop.classList.toggle("is-visible", visible);
   backToTop.inert = !visible;
 }
