@@ -1,0 +1,68 @@
+const query = document.querySelector("#publication-query");
+const count = document.querySelector("#publication-count");
+const yearNavigation = document.querySelector(".year-nav");
+const yearLinks = new Map([...yearNavigation.querySelectorAll("a")].map(link => [link.hash.slice(1), link]));
+
+function searchWords(text) {
+  return text.toLowerCase().normalize("NFKD").replace(/\p{M}+/gu, "").match(/[\p{L}\p{N}]+/gu) ?? [];
+}
+
+const groups = [...document.querySelectorAll(".publication-year")].map(section => ({
+  section,
+  link: yearLinks.get(section.id),
+  papers: [...section.querySelectorAll(".publication")].map(paper => ({
+    paper,
+    text: searchWords([...paper.querySelectorAll("h3, .publication-authors, .publication-venue")]
+      .map(field => field.textContent).join(" ")).join(" "),
+  })),
+}));
+
+function filterPublications() {
+  const words = searchWords(query.value);
+  let matches = 0;
+  for (const { section, link, papers } of groups) {
+    let visible = false;
+    for (const { paper, text } of papers) {
+      const matched = words.every(word => text.includes(word));
+      paper.hidden = !matched;
+      visible ||= matched;
+      if (matched) matches += 1;
+    }
+    section.hidden = !visible;
+    link.hidden = !visible;
+  }
+  yearNavigation.hidden = matches === 0;
+  const label = words.length ? "result" : "publication";
+  const ending = matches === 1 ? "" : "s";
+  count.textContent = matches ? matches + " " + label + ending : "No publications match your search.";
+}
+
+query.addEventListener("input", filterPublications);
+query.closest(".publication-search").hidden = false;
+filterPublications();
+
+const dialog = document.querySelector("#citation-dialog");
+const citationText = document.querySelector("#citation-text");
+const copyButton = document.querySelector("#copy-citation");
+const citationStatus = document.querySelector("#citation-status");
+
+if (typeof dialog.showModal === "function") {
+  for (const button of document.querySelectorAll(".publication-bibtex")) {
+    button.hidden = false;
+    button.addEventListener("click", () => {
+      citationText.textContent = button.dataset.citation;
+      citationStatus.textContent = "";
+      dialog.showModal();
+    });
+  }
+}
+
+copyButton.hidden = !navigator.clipboard?.writeText;
+copyButton.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(citationText.textContent);
+    citationStatus.textContent = "Copied.";
+  } catch {
+    citationStatus.textContent = "Select the citation text and copy it.";
+  }
+});
