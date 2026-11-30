@@ -153,6 +153,10 @@ def render_pages():
     publications = read_json("data/publications.json")
     service = read_json("data/academic-service.json")
     profiles = read_json("data/profiles.json")
+    verification_tags = "".join(
+        f'  <meta name="{escape(name)}" content="{escape(value)}">\n'
+        for name, value in read_json("data/search-verification.json").items()
+    )
     shared = profile_markup(profiles)
     shared.update({key: escape(profiles[key]) for key in ("telegram", "github")})
     shared["css_version"] = asset_version("site.css")
@@ -180,6 +184,7 @@ def render_pages():
                 alternate_locale=labels["ru" if language == "en" else "en"]["locale"],
                 og_image_url=f"{ORIGIN}/assets/{common['og_image']}",
                 structured_data=profile_schema(language, labels, profiles) if page == "home" else "",
+                search_verification=verification_tags if (language, page) == ("en", "home") else "",
                 scripts="\n".join(
                     f'  <script {attributes} src="/assets/{name}?v={asset_version(name)}"></script>'
                     for name, attributes in [("back-to-top.js", "defer"), *scripts[page]]
