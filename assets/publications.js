@@ -21,6 +21,38 @@ const groups = [...document.querySelectorAll(".publication-year")].map(section =
   })),
 }));
 
+let activeYear;
+let yearUpdatePending = false;
+
+function updateActiveYear() {
+  yearUpdatePending = false;
+  const visible = groups.map(({ section }) => section).filter(section => !section.hidden);
+  let current = visible[0];
+  if (current) {
+    const root = document.documentElement;
+    const anchorOffset = parseFloat(getComputedStyle(root).scrollPaddingTop)
+      + parseFloat(getComputedStyle(current).scrollMarginTop);
+    const focusLine = Math.max(anchorOffset + 1, root.clientHeight * 0.28);
+    for (const section of visible) {
+      if (section.getBoundingClientRect().top > focusLine) break;
+      current = section;
+    }
+    if (window.scrollY > 0 && window.scrollY + root.clientHeight >= root.scrollHeight - 1) {
+      current = visible.at(-1);
+    }
+  }
+  if (current === activeYear) return;
+  activeYear?.classList.remove("is-active-year");
+  current?.classList.add("is-active-year");
+  activeYear = current;
+}
+
+function scheduleYearUpdate() {
+  if (yearUpdatePending) return;
+  yearUpdatePending = true;
+  requestAnimationFrame(updateActiveYear);
+}
+
 function filterPublications() {
   const words = searchWords(query.value);
   let matches = 0;
@@ -38,9 +70,12 @@ function filterPublications() {
   yearNavigation.hidden = matches === 0;
   const labels = words.length ? messages.results : messages.publications;
   count.textContent = matches ? `${matches} ${labels[plural.select(matches)]}` : messages.empty;
+  scheduleYearUpdate();
 }
 
 query.addEventListener("input", filterPublications);
+window.addEventListener("scroll", scheduleYearUpdate, { passive: true });
+window.addEventListener("resize", scheduleYearUpdate);
 query.closest(".publication-search").hidden = false;
 filterPublications();
 

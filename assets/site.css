@@ -707,7 +707,31 @@ h2, .education-year {
 .footer-research { text-align: center; }
 .footer-research p { margin-bottom: .3rem; color: var(--ink-soft); font: 650 .83rem/1.4 var(--mono); }
 .site-footer .footer-research nav { justify-content: center; gap: .4rem 1rem; }
-.footer-contact { justify-self: end; }
+.footer-actions {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: clamp(.55rem, 1.5vw, 1.2rem);
+}
+
+.back-to-top {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid currentColor;
+  border-radius: .18rem;
+  font-size: 1.25rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.site-footer .back-to-top:hover, .back-to-top:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
 
 .subpage { min-height: 75vh; padding-block: clamp(3rem, 7vw, 6rem) 4.3rem; }
 .subpage-header { margin-bottom: 1.65rem; }
@@ -751,7 +775,14 @@ h2, .education-year {
   scroll-margin-top: 1.3rem;
 }
 
-.publication-year h2, .education-year { color: var(--accent); font-size: clamp(1.75rem, 4vw, 3.2rem); }
+.publication-year h2, .education-year { font-size: clamp(1.75rem, 4vw, 3.2rem); }
+.publication-year.is-active-year h2, .education-year { color: var(--accent); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .publication-year h2 { transition: color .28s ease; }
+  .back-to-top { transition: color .15s, border-color .15s, background-color .15s; }
+}
+
 .publication-list { padding: 0; margin: 0; list-style: none; }
 .publication { padding: 1rem 0 1.15rem; border-top: 1px solid var(--rule); }
 .publication h3 { max-width: 51rem; font-size: clamp(1.07rem, 1.5vw, 1.32rem); line-height: 1.27; letter-spacing: -.02em; }
