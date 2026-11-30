@@ -7,8 +7,9 @@
   <meta name="description" content="Research by Alexandr Axyonov on multimodal learning, computer vision, speech recognition, and emotion recognition.">
   <title>Alexandr Axyonov — Machine Learning Researcher</title>
   <link rel="canonical" href="https://alexandraxyonov.github.io/">
-  <link rel="stylesheet" href="assets/site.css?v=sticky-nav">
+  <link rel="stylesheet" href="assets/site.css?v=research-controls">
   <script type="module" src="assets/academic-service.js?v=journal-toggle"></script>
+  <script type="module" src="assets/research-interests.js?v=research-drag"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -29,7 +30,7 @@
         <h1 id="home-title">Alexandr<br>Axyonov<span class="accent">.</span></h1>
         <p class="hero-degree">PhD in Engineering</p>
         <p class="hero-role">Machine Learning Researcher</p>
-        <p class="hero-topics">Multimodal learning, computer vision, and speech and emotion recognition.</p>
+        <p class="hero-topics">Developing machine learning methods for multimodal perception, human behavior analysis, and intelligent interactive systems.</p>
         <a class="button button-dark" href="#research">Explore research</a>
       </div>
       <figure class="hero-visual">
@@ -37,12 +38,36 @@
       </figure>
     </section>
 
-    <nav class="hero-profiles" aria-label="Research profiles">
-      <a href="https://scholar.google.com/citations?user=Hs95wd4AAAAJ" target="_blank" rel="noopener"><span class="profile-icon profile-icon-google-scholar" aria-hidden="true"></span><span>Google Scholar</span></a>
-      <a href="https://orcid.org/0000-0002-7479-2851" target="_blank" rel="noopener"><span class="profile-icon profile-icon-orcid" aria-hidden="true"></span><span>ORCID</span></a>
-      <a href="https://www.scopus.com/authid/detail.uri?authorId=57203963345" target="_blank" rel="noopener"><span class="profile-icon profile-icon-scopus" aria-hidden="true"></span><span>Scopus</span></a>
-      <a href="https://www.webofscience.com/wos/author/record/AAH-3902-2021" target="_blank" rel="noopener"><span class="profile-icon profile-icon-clarivate" aria-hidden="true"></span><span>Web of Science</span></a>
-    </nav>
+    <div class="research-overview">
+      <section class="research-interests" aria-labelledby="research-interests-title">
+        <h2 id="research-interests-title">Research Interests</h2>
+        <div class="research-interest-controls">
+          <button type="button" class="interest-arrow interest-arrow-prev" aria-label="Previous research interest" aria-controls="research-interest-list" hidden></button>
+          <div class="research-interest-viewport">
+            <ul class="research-interest-list" id="research-interest-list" role="list">
+              <li>Multimodal Learning</li>
+              <li>Deep Learning</li>
+              <li>Affective Computing</li>
+              <li>Generative AI</li>
+              <li>Speech Processing</li>
+              <li>Computer Vision</li>
+              <li>Multi-Task Learning</li>
+              <li>Human–Computer Interaction</li>
+            </ul>
+          </div>
+          <button type="button" class="interest-arrow interest-arrow-next" aria-label="Next research interest" aria-controls="research-interest-list" hidden></button>
+          <span class="research-interest-status" role="status"></span>
+        </div>
+      </section>
+      <nav class="hero-profiles" aria-label="Research Profiles">
+        <ul class="research-profile-list">
+          <li><a href="https://scholar.google.com/citations?user=Hs95wd4AAAAJ" target="_blank" rel="noopener"><span class="profile-icon profile-icon-google-scholar" aria-hidden="true"></span><span>Google Scholar</span></a></li>
+          <li><a href="https://orcid.org/0000-0002-7479-2851" target="_blank" rel="noopener"><span class="profile-icon profile-icon-orcid" aria-hidden="true"></span><span>ORCID</span></a></li>
+          <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57203963345" target="_blank" rel="noopener"><span class="profile-icon profile-icon-scopus" aria-hidden="true"></span><span>Scopus</span></a></li>
+          <li><a href="https://www.webofscience.com/wos/author/record/AAH-3902-2021" target="_blank" rel="noopener"><span class="profile-icon profile-icon-clarivate" aria-hidden="true"></span><span>Web of Science</span></a></li>
+        </ul>
+      </nav>
+    </div>
 
     <section class="research" id="research" aria-labelledby="research-title">
       <div class="section-heading">
