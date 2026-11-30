@@ -7,17 +7,20 @@
   <meta name="description" content="Research by Alexandr Axyonov on multimodal learning, computer vision, speech recognition, and emotion recognition.">
   <title>Alexandr Axyonov — Machine Learning Researcher</title>
   <link rel="canonical" href="https://alexandraxyonov.github.io/">
-  <link rel="stylesheet" href="assets/site.css?v=research-links">
+  <link rel="stylesheet" href="assets/site.css?v=sticky-nav">
+  <script type="module" src="assets/academic-service.js?v=journal-toggle"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="masthead shell">
-    <a class="wordmark" href="./" aria-current="page">Alexandr Axyonov</a>
-    <nav class="site-nav" aria-label="Main navigation">
-      <a href="publications/">Publications</a>
-      <a href="cv/">CV</a>
-      <a class="nav-contact" href="https://t.me/MiSTe_R" target="_blank" rel="noopener">Contact</a>
-    </nav>
+  <header class="site-header">
+    <div class="masthead shell">
+      <a class="wordmark" href="./" aria-current="page">Alexandr Axyonov</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="publications/">Publications</a>
+        <a href="cv/">CV</a>
+        <a class="nav-contact" href="https://t.me/MiSTe_R" target="_blank" rel="noopener">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main class="shell" id="main">
@@ -163,6 +166,25 @@
 
       <div class="publications-action">
         <a class="button button-outline" href="publications/">View all publications</a>
+      </div>
+    </section>
+
+    <section class="academic-service" id="academic-service" aria-labelledby="academic-service-title" hidden>
+      <div class="section-heading">
+        <h2 id="academic-service-title">Academic Service</h2>
+      </div>
+
+      <div class="academic-service-grid">
+        <section aria-labelledby="journal-reviewing-title">
+          <h3 id="journal-reviewing-title">Journal Reviewing</h3>
+          <ul class="journal-list" id="service-journals"></ul>
+          <button class="button button-outline journal-toggle" type="button" aria-controls="service-journals" aria-expanded="false" hidden>View all journals</button>
+        </section>
+
+        <section aria-labelledby="conference-service-title">
+          <h3 id="conference-service-title">Conference Service</h3>
+          <ul class="conference-list" id="service-conferences"></ul>
+        </section>
       </div>
     </section>
   </main>

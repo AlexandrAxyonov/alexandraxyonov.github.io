@@ -17,7 +17,10 @@
 
 [hidden] { display: none !important; }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.75rem;
+}
 
 body {
   margin: 0;
@@ -56,14 +59,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, pre:focus-visible {
   margin-inline: auto;
 }
 
+.site-header {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  background: var(--paper);
+}
+
 .masthead {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem;
-}
-
-.masthead {
   min-height: 5rem;
   padding-block: .9rem;
   border-bottom: 1px solid var(--rule);
@@ -445,6 +452,72 @@ h2, .education-year {
 
 .publications-action { margin-top: 1.55rem; }
 
+.academic-service {
+  padding: clamp(2.15rem, 4.4vw, 4.2rem) 0 clamp(2.75rem, 5vw, 4.5rem);
+  border-top: 2px solid var(--ink);
+}
+
+.academic-service-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: clamp(2rem, 4vw, 4.8rem);
+}
+
+.academic-service-grid h3 {
+  margin-bottom: 1rem;
+  font-size: clamp(1.25rem, 2vw, 1.7rem);
+  letter-spacing: -.035em;
+  line-height: 1.15;
+}
+
+.journal-list, .conference-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.journal-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+
+.journal-list li { max-width: 100%; }
+
+.journal-list a {
+  display: flex;
+  min-height: 2.45rem;
+  align-items: center;
+  padding: .38rem .65rem;
+  border: 1px solid var(--rule);
+  background: var(--tint);
+  font-size: .93rem;
+  font-weight: 650;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.journal-list a:hover, .journal-list a:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.journal-toggle { margin-top: .85rem; cursor: pointer; }
+
+.conference-list li + li {
+  margin-top: .85rem;
+  padding-top: .85rem;
+  border-top: 1px solid var(--rule);
+}
+
+.conference-list h4 { margin: 0; font-size: 1rem; line-height: 1.35; }
+.conference-list p { margin-top: .25rem; color: var(--ink-soft); font-size: .93rem; }
+
+@media (max-width: 48rem) {
+  .academic-service-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
 .site-footer {
   display: grid;
   grid-template-columns: minmax(max-content, 1fr) minmax(0, 2.6fr) minmax(max-content, 1fr);
@@ -605,6 +678,7 @@ h2, .education-year {
 }
 
 @media (max-width: 40rem) {
+  html { scroll-padding-top: 6.75rem; }
   .hero-visual { aspect-ratio: 1 / 1; }
   .hero-profiles { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: .25rem; }
   .masthead { flex-wrap: wrap; justify-content: flex-start; gap: .5rem 1rem; }
