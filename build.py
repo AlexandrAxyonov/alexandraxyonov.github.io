@@ -157,7 +157,7 @@ def render_pages():
                 og_image_url=f"{ORIGIN}/assets/{common['og_image']}",
                 scripts="\n".join(
                     f'  <script {attributes} src="/assets/{name}?v={asset_version(name)}"></script>'
-                    for name, attributes in scripts[page]
+                    for name, attributes in [("back-to-top.js", "defer"), *scripts[page]]
                 ),
                 main=body.substitute(common),
             )

@@ -11,6 +11,7 @@
   --dark-ink: #fbf6eb;
   --sans: "Helvetica Neue", Arial, sans-serif;
   --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --shell-gutter: max(clamp(1.25rem, 4.15vw, 4.5rem), (100% - 82rem) / 2);
 }
 
 * { box-sizing: border-box; }
@@ -55,7 +56,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, pre:focus-visible {
 .skip-link:focus { transform: translateY(0); }
 
 .shell {
-  width: min(100% - 2 * clamp(1.25rem, 4.15vw, 4.5rem), 82rem);
+  width: calc(100% - 2 * var(--shell-gutter));
   margin-inline: auto;
 }
 
@@ -707,27 +708,31 @@ h2, .education-year {
 .footer-research { text-align: center; }
 .footer-research p { margin-bottom: .3rem; color: var(--ink-soft); font: 650 .83rem/1.4 var(--mono); }
 .site-footer .footer-research nav { justify-content: center; gap: .4rem 1rem; }
-.footer-actions {
-  display: flex;
-  align-items: center;
-  justify-self: end;
-  gap: clamp(.55rem, 1.5vw, 1.2rem);
+.footer-contact { justify-self: end; }
+
+@media (max-width: 84rem) {
+  .site-footer { padding-bottom: max(4rem, calc(3.25rem + env(safe-area-inset-bottom, 0px))); }
 }
 
 .back-to-top {
+  --button-size: 2.75rem;
+  position: fixed;
+  z-index: 1;
+  inset-inline-end: max(.75rem, env(safe-area-inset-right, 0px), var(--shell-gutter) - var(--button-size) - .6rem);
+  inset-block-end: max(.75rem, env(safe-area-inset-bottom, 0px));
   display: grid;
-  flex: 0 0 auto;
   place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
+  width: var(--button-size);
+  height: var(--button-size);
   border: 1px solid currentColor;
   border-radius: .18rem;
+  background: var(--paper);
   font-size: 1.25rem;
   line-height: 1;
   text-decoration: none;
 }
 
-.site-footer .back-to-top:hover, .back-to-top:focus-visible {
+.back-to-top:hover, .back-to-top:focus-visible {
   border-color: var(--accent);
   background: var(--accent);
   color: #fff;
