@@ -12,6 +12,8 @@
   --sans: "Helvetica Neue", Arial, sans-serif;
   --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   --shell-gutter: max(clamp(1.25rem, 4.15vw, 4.5rem), (100% - 82rem) / 2);
+  --back-to-top-size: 2.75rem;
+  --back-to-top-bottom: max(1.5rem, calc(.75rem + env(safe-area-inset-bottom, 0px)));
 }
 
 * { box-sizing: border-box; }
@@ -710,26 +712,34 @@ h2, .education-year {
 .site-footer .footer-research nav { justify-content: center; gap: .4rem 1rem; }
 .footer-contact { justify-self: end; }
 
-@media (max-width: 84rem) {
-  .site-footer { padding-bottom: max(4rem, calc(3.25rem + env(safe-area-inset-bottom, 0px))); }
+@media (max-width: 90rem) {
+  .site-footer { padding-bottom: calc(var(--back-to-top-bottom) + var(--back-to-top-size) + .75rem); }
 }
 
 .back-to-top {
-  --button-size: 2.75rem;
   position: fixed;
   z-index: 1;
-  inset-inline-end: max(.75rem, env(safe-area-inset-right, 0px), var(--shell-gutter) - var(--button-size) - .6rem);
-  inset-block-end: max(.75rem, env(safe-area-inset-bottom, 0px));
+  inset-inline-end: max(1rem, env(safe-area-inset-right, 0px), var(--shell-gutter) - var(--back-to-top-size) - 1.5rem);
+  inset-block-end: var(--back-to-top-bottom);
   display: grid;
   place-items: center;
-  width: var(--button-size);
-  height: var(--button-size);
+  width: var(--back-to-top-size);
+  height: var(--back-to-top-size);
   border: 1px solid currentColor;
   border-radius: .18rem;
   background: var(--paper);
   font-size: 1.25rem;
   line-height: 1;
   text-decoration: none;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
 }
 
 .back-to-top:hover, .back-to-top:focus-visible {
@@ -785,7 +795,7 @@ h2, .education-year {
 
 @media (prefers-reduced-motion: no-preference) {
   .publication-year h2 { transition: color .28s ease; }
-  .back-to-top { transition: color .15s, border-color .15s, background-color .15s; }
+  .back-to-top { transition: opacity .28s ease, visibility .28s, color .15s, border-color .15s, background-color .15s; }
 }
 
 .publication-list { padding: 0; margin: 0; list-style: none; }
