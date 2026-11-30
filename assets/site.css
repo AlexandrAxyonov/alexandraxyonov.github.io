@@ -103,6 +103,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, pre:focus-visible {
   padding: .44rem .9rem;
   border: 1px solid currentColor;
   border-radius: .18rem;
+  transition: background-color .15s, border-color .15s, color .15s;
+}
+
+.site-nav .nav-contact:hover, .site-nav .nav-contact:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
 }
 
 .hero {
@@ -110,7 +117,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, pre:focus-visible {
   grid-template-columns: minmax(0, .91fr) minmax(0, 1.09fr);
   align-items: center;
   gap: clamp(2rem, 5.5vw, 5.35rem);
-  padding-block: clamp(4.15rem, 8vw, 7.7rem);
+  padding-block: clamp(4.15rem, 8vw, 7.7rem) clamp(2rem, 3.5vw, 3.75rem);
 }
 
 h1, h2, h3 { text-wrap: balance; }
@@ -167,13 +174,56 @@ h1, h2, h3 { text-wrap: balance; }
 .button-outline { background: transparent; color: var(--ink); }
 .button:hover { border-color: var(--accent); background: var(--accent); color: #fff; }
 
-.hero-visual { background: var(--dark); }
-.hero-visual img { width: 100%; height: auto; }
+.hero-visual { aspect-ratio: 4 / 3; overflow: hidden; background: var(--tint); }
+.hero-visual img { width: 100%; height: 100%; object-fit: cover; object-position: center 60%; }
+
+.hero-profiles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .5rem;
+  padding-bottom: clamp(.75rem, 1.5vw, 1.25rem);
+}
+
+.hero-profiles a {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: .25rem;
+  color: var(--ink);
+  font-size: 1.04rem;
+  font-weight: 650;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  transition: color .18s ease;
+}
+
+.hero-profiles a:hover, .hero-profiles a:focus-visible {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.profile-icon {
+  flex: none;
+  width: 1.28rem;
+  height: 1.28rem;
+  background: currentColor;
+  -webkit-mask: var(--profile-icon) center / contain no-repeat;
+  mask: var(--profile-icon) center / contain no-repeat;
+}
+
+.profile-icon-google-scholar { --profile-icon: url("academicons/google-scholar.svg"); }
+.profile-icon-orcid { --profile-icon: url("academicons/orcid.svg"); }
+.profile-icon-scopus { --profile-icon: url("academicons/scopus.svg"); }
+.profile-icon-clarivate { --profile-icon: url("academicons/clarivate.svg"); }
 
 .research { padding: clamp(2.15rem, 4.4vw, 4.2rem) 0 4rem; border-top: 2px solid var(--ink); }
 .section-heading { margin-bottom: clamp(1.55rem, 3vw, 2.65rem); }
 
-h2 {
+h2, .education-year {
   font-size: clamp(2.4rem, 5.05vw, 4.85rem);
   font-weight: 750;
   line-height: .98;
@@ -296,6 +346,16 @@ h2 {
 .compact-card .card-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; }
 .compact-card .card-links { margin-top: auto; padding-top: 1.15rem; }
 .card-art { position: relative; height: clamp(10rem, 19vw, 15rem); }
+
+.mavagen-card { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.mavagen-figure { height: auto; min-height: 12rem; background: #e9ded0; }
+.mavagen-figure .figure-note { color: #764232; text-align: center; }
+.mavagen-figure .diagram-row span {
+  display: grid;
+  place-items: center;
+  border-color: #c3a998;
+  background: #f3e8dc;
+}
 
 .speech-diagram { overflow: hidden; background: var(--dark); }
 .speech-diagram img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 81%; }
@@ -442,7 +502,7 @@ h2 {
   scroll-margin-top: 1.3rem;
 }
 
-.publication-year h2 { color: var(--accent); font-size: clamp(1.75rem, 4vw, 3.2rem); }
+.publication-year h2, .education-year { color: var(--accent); font-size: clamp(1.75rem, 4vw, 3.2rem); }
 .publication-list { padding: 0; margin: 0; list-style: none; }
 .publication { padding: 1rem 0 1.15rem; border-top: 1px solid var(--rule); }
 .publication h3 { max-width: 51rem; font-size: clamp(1.07rem, 1.5vw, 1.32rem); line-height: 1.27; letter-spacing: -.02em; }
@@ -524,18 +584,29 @@ h2 {
 .cv-education { margin-top: clamp(2.65rem, 5vw, 4.5rem); }
 .cv-education h2 { margin-bottom: 1.2rem; font-size: clamp(2rem, 4.1vw, 3.55rem); }
 .education-list { padding: 0; margin: 0; list-style: none; }
-.education-list li { display: grid; grid-template-columns: 4.4rem 1fr; gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--rule); }
+.education-list li {
+  display: grid;
+  grid-template-columns: clamp(4.25rem, 10vw, 8rem) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(.85rem, 2vw, 1.5rem);
+  padding: 1rem 0;
+  border-top: 1px solid var(--rule);
+}
+
 .education-list h3 { font-size: 1.12rem; line-height: 1.35; text-wrap: wrap; }
-.education-list p { margin-top: .3rem; color: var(--ink-soft); }
+.education-details p { margin-top: .3rem; }
+.education-field { color: var(--ink-soft); font-size: .93rem; }
+.education-description { max-width: 42rem; }
 
 @media (max-width: 55rem) {
-  .hero { grid-template-columns: minmax(0, 1fr); gap: 2rem; padding-block: 3.5rem 3rem; }
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 2rem; padding-block: 3.5rem 1.5rem; }
   .hero h1 { font-size: clamp(3.75rem, 11vw, 6.9rem); }
-  .hero-visual { max-width: 44rem; width: 100%; }
-  .hero-visual img { max-height: 30rem; object-fit: cover; }
+  .hero-visual { width: 100%; max-width: 44rem; max-height: 30rem; }
 }
 
 @media (max-width: 40rem) {
+  .hero-visual { aspect-ratio: 1 / 1; }
+  .hero-profiles { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: .25rem; }
   .masthead { flex-wrap: wrap; justify-content: flex-start; gap: .5rem 1rem; }
   .masthead .wordmark { flex-basis: 100%; }
   .site-nav { gap: .55rem .9rem; }
@@ -544,7 +615,7 @@ h2 {
   .site-footer { grid-template-columns: minmax(0, 1fr) auto; row-gap: 1.05rem; }
   .footer-research { grid-column: 1 / -1; grid-row: 2; text-align: left; }
   .site-footer .footer-research nav { justify-content: start; }
-  .featured-card, .research-grid { grid-template-columns: minmax(0, 1fr); }
+  .featured-card, .research-grid, .mavagen-card { grid-template-columns: minmax(0, 1fr); }
   .featured-card .card-copy { align-self: auto; }
   .tacme-diagram { min-height: 13.8rem; }
   .publication-year { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
@@ -562,5 +633,5 @@ h2 {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .button { transition: none; }
+  .button, .nav-contact, .hero-profiles a { transition: none; }
 }

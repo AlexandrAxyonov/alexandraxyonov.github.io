@@ -1,0 +1,7 @@
+Academicons 1.9.4, James Walsh and contributors
+
+Unmodified SVG source artwork: https://github.com/jpswalsh/academicons/tree/v1.9.4/svg
+Academicons project and licensing: https://jpswalsh.github.io/academicons/
+Upstream license information: https://github.com/jpswalsh/academicons/blob/v1.9.4/README.md#license
+
+The respective owners retain rights to their product names and marks.
