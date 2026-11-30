@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT / "site"
 ORIGIN = "https://alexandraxyonov.github.io"
 ROUTES = {"home": "", "publications": "publications/", "cv": "cv/"}
+LANGUAGES = ("en", "ru")
 
 
 def read_json(path):
@@ -30,6 +31,29 @@ def asset_version(name):
 def route(language, page):
     prefix = "/ru/" if language == "ru" else "/"
     return prefix + ROUTES[page]
+
+
+def profile_schema(language, labels, profiles):
+    localized = labels[language]
+    other_language = "ru" if language == "en" else "en"
+    data = {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": ORIGIN + route(language, "home"),
+        "inLanguage": language,
+        "mainEntity": {
+            "@type": "Person",
+            "@id": ORIGIN + route("en", "home") + "#person",
+            "name": localized["person"],
+            "alternateName": labels[other_language]["person"],
+            "description": localized["home_description"],
+            "image": ORIGIN + "/assets/avatar.webp",
+            "url": ORIGIN + route("en", "home"),
+            "sameAs": [record["url"] for record in profiles["profiles"].values()],
+        },
+    }
+    payload = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+    return f'  <script type="application/ld+json">{payload}</script>\n'
 
 
 def external_link(url, text):
@@ -125,7 +149,7 @@ def publications_markup(data, language, labels):
 
 
 def render_pages():
-    labels = {language: read_json(f"locales/{language}.json") for language in ("en", "ru")}
+    labels = {language: read_json(f"locales/{language}.json") for language in LANGUAGES}
     publications = read_json("data/publications.json")
     service = read_json("data/academic-service.json")
     profiles = read_json("data/profiles.json")
@@ -155,6 +179,7 @@ def render_pages():
                 title=common[f"{page}_title"], description=common[f"{page}_description"],
                 alternate_locale=labels["ru" if language == "en" else "en"]["locale"],
                 og_image_url=f"{ORIGIN}/assets/{common['og_image']}",
+                structured_data=profile_schema(language, labels, profiles) if page == "home" else "",
                 scripts="\n".join(
                     f'  <script {attributes} src="/assets/{name}?v={asset_version(name)}"></script>'
                     for name, attributes in [("back-to-top.js", "defer"), *scripts[page]]
@@ -166,11 +191,25 @@ def render_pages():
             yield Path(route(language, page).lstrip("/")) / "index.html", layout.substitute(page_context)
 
 
+def render_site():
+    yield from render_pages()
+    urls = "".join(
+        f"  <url><loc>{escape(ORIGIN + route(language, page))}</loc></url>\n"
+        for language in LANGUAGES for page in ROUTES
+    )
+    yield Path("sitemap.xml"), (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{urls}</urlset>\n"
+    )
+    yield Path("robots.txt"), f"User-agent: *\nAllow: /\n\nSitemap: {ORIGIN}/sitemap.xml\n"
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--output", type=Path, help="Build a standalone static site in this directory")
-    mode.add_argument("--check", action="store_true", help="Verify that the checked-in pages match the sources")
+    mode.add_argument("--check", action="store_true", help="Verify that the checked-in output matches the sources")
     args = parser.parse_args()
     output = args.output.resolve() if args.output else ROOT
     if output != ROOT:
@@ -179,7 +218,7 @@ def main():
             shutil.copy2(ROOT / filename, output / filename)
 
     stale = []
-    for relative, contents in render_pages():
+    for relative, contents in render_site():
         path = output / relative
         if args.check:
             if not path.exists() or path.read_text(encoding="utf-8") != contents:
@@ -190,7 +229,7 @@ def main():
 
     if stale:
         parser.exit(1, "Regenerate with python3 build.py: " + ", ".join(stale) + "\n")
-    print("Verified six generated pages." if args.check else f"Built six pages in {output}")
+    print("Verified generated pages, sitemap.xml and robots.txt." if args.check else f"Built site in {output}")
 
 
 if __name__ == "__main__":
