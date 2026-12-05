@@ -160,6 +160,7 @@ def render_pages():
     shared = profile_markup(profiles)
     shared.update({key: escape(profiles[key]) for key in ("telegram", "github")})
     shared["css_version"] = asset_version("site.css")
+    shared["wordmark"] = template("wordmark").substitute().strip()
     pages = {page: template(page) for page in ROUTES}
     layout = template("layout")
     scripts = {

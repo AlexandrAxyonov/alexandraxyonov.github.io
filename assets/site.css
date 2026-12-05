@@ -80,17 +80,15 @@ a:focus-visible, button:focus-visible, input:focus-visible, pre:focus-visible {
 }
 
 .wordmark {
-  font-size: 1.12rem;
-  font-weight: 750;
-  letter-spacing: -.035em;
-  text-decoration: none;
+  display: inline-grid;
+  place-items: center;
+  justify-self: start;
+  min-block-size: 2.75rem;
 }
 
-.wordmark:hover, .wordmark:focus-visible {
-  color: var(--accent);
-  text-decoration: underline;
-  text-underline-offset: .2em;
-}
+.wordmark-symbol { display: block; }
+.wordmark-dot { fill: var(--accent); }
+.wordmark:hover, .wordmark:focus-visible { color: var(--accent); }
 
 .site-nav, .site-footer nav {
   display: flex;
@@ -907,7 +905,7 @@ h2, .education-year {
 }
 
 @media (max-width: 40rem) {
-  html { scroll-padding-top: 6.75rem; }
+  html { scroll-padding-top: 7.5rem; }
   .hero-visual { aspect-ratio: 1 / 1; }
   .interest-arrow { width: 2.75rem; }
   .research-profile-list {
@@ -915,14 +913,25 @@ h2, .education-year {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .research-profile-list > li:nth-child(even) > a { margin-inline-start: auto; }
-  .masthead { flex-wrap: wrap; justify-content: flex-start; gap: .5rem 1rem; }
-  .masthead .wordmark { flex: 1; }
-  .site-nav { order: 1; flex-basis: 100%; margin-inline-start: 0; gap: .55rem .9rem; }
-  .site-nav a { font-size: .875rem; }
-  .nav-contact { padding: .25rem .65rem; }
+  .masthead { flex-wrap: wrap; gap: .35rem 1rem; padding-block: .5rem; }
+  .site-nav { order: 1; flex-basis: 100%; flex-wrap: nowrap; margin-inline-start: 0; gap: .9rem; }
+  .site-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+    font-size: .875rem;
+  }
+  .site-nav .nav-contact { margin-inline-start: auto; padding: .25rem .65rem; }
   .site-footer { grid-template-columns: minmax(0, 1fr) auto; row-gap: 1.05rem; }
-  .footer-research { grid-column: 1 / -1; grid-row: 2; text-align: left; }
-  .site-footer .footer-research nav { justify-content: start; }
+  .footer-research { grid-column: 1 / -1; grid-row: 2; }
+  .site-footer .footer-research nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .25rem 1rem;
+    inline-size: min(100%, 22rem);
+    margin-inline: auto;
+  }
+  .footer-research nav a { padding-block: .26rem; }
   .featured-card, .research-grid, .mavagen-card { grid-template-columns: minmax(0, 1fr); }
   .featured-card .card-copy { align-self: auto; }
   .tacme-diagram { min-height: 13.8rem; }
