@@ -16,6 +16,11 @@
       "featured": true
     },
     {
+      "name": "Neural Networks",
+      "url": "https://www.sciencedirect.com/journal/neural-networks",
+      "featured": true
+    },
+    {
       "name": "Computer Speech & Language",
       "url": "https://www.sciencedirect.com/journal/computer-speech-and-language",
       "featured": true
@@ -83,6 +88,10 @@
     {
       "name": "Virtual Worlds",
       "url": "https://www.mdpi.com/journal/virtualworlds"
+    },
+    {
+      "name": "Algorithms",
+      "url": "https://www.mdpi.com/journal/algorithms"
     },
     {
       "name": "Informatics and Automation",
